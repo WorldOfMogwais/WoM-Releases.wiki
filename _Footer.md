@@ -1,1 +1,1 @@
-<p align="left"><img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> © The World of Mogwais 2020 </p>
+<p align="left"><img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> ©The World of Mogwais 2020 </p>
