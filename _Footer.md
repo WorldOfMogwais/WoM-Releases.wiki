@@ -1,1 +1,1 @@
-<p align="left"><img src="https://www.mogwaicoin.org/images/Gizmo-Sit.png" style="float: left;" width="40" height="35"/> © The World of Mogwais 2020 </p>
+<p align="left"><img src="https://www.mogwaicoin.org/images/Gizmo-Sit.png" style="float: left;" width="30" height="26"/> © The World of Mogwais 2020 </p>
