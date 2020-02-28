@@ -1,1 +1,1 @@
-The World of Mogwais © 2020
+<p align="left"><img src="https://www.mogwaicoin.org/images/gizmo-1.png"style="float: left;" src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="120" height="65"/> © The World of Mogwais 2020 </p>
