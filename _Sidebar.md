@@ -8,6 +8,12 @@
 
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Twitter](https://twitter.com/mogwaicoin)
 
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [facebook](https://www.facebook.com/mogwaicoin)
+
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [reddit](https://www.reddit.com/r/mogwaicoin/)
+
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Telegram](https://t.me/mogwaicoin)
+
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Github Issues](https://github.com/WorldOfMogwais/WoM-Releases/issues)
 
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Github Enhancements](  https://github.com/orgs/WorldOfMogwais/projects/4)
