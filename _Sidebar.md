@@ -5,7 +5,7 @@
 [Discord community chat](https://discord.gg/2Aq2rb5)
 
 ### Markets
-[MOG live quotes](https://www.coingecko.com/en/coins/mogwai#markets)
+[MOG live quotes](https://www.coingecko.com/en/coins/mogwai)
 
 ### Transaction explorer
 [Mogwai Coin Explorer (MOG transactions)](https://explorer.mogwaicoin.org/)
