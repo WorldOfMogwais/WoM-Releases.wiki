@@ -13,16 +13,13 @@ Thank you for believing in the vision and us and for being part of this exciting
 Warmest regards
 
 The World of Mogwai Team
-- darkfriend77
-- superreeen
-- metastar77
-
+<p align="left"><img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> darkfriend77</p> 
+<p align="left"><img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> superreeen </p> 
+<p align="left"><img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> metastar77 </p>
 
 ## Story
 The World of Mogwai game is based on Mogwai Coin, an experimental blockchain project, driven by the idea of adding gamification to the blockchain technology. Beeing forked of [Dash](https://www.dash.org/), an adaptive and cutting-edge cryptocurrency of the twenty-first century, we can offer solid features like masternode-technology (links to explanation), near-instant and secure payments, anonymous transaction and last but not least gamification elements for the community. In the game You interact with Mogwais. It's concept is based on popular role playing games and will include some features as found in trading card games. The story about "The World of Mogwais" is based on a cultural background in Asia. However, the story and the interpretation we are following is not limited to this universe. It involves creative ideas and fictional realities without any relation to culture or religious backgrounds.
 
-## Mogwai Coin
-Mogwai Coin is an innovative and adaptive modern cryptocurrency available to everyone. Cryptocurrencies experienced an amazing level of growth in awareness, but still only a fragment of people uses them daily or even possesses a cryptocurrency wallet. One of the main goals of Mogwaicoin is to lower the hurdles for mainstream adaptation of blockchain projects by creating new incents with interaction and gamification elements, paired with a wide disposability on mobile devices and personal computers. 
 
 
 
