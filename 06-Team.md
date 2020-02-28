@@ -31,4 +31,4 @@ Role: Core Support
 A great partner when it comes to seek out new ways to solve a question or find a little gap to pass through. He has been an early Bitcoin adapter with all the good and the bad parts of it. Working in the financial sector for over twenty years he is a great complement in our team. He is a passionate guitar player and loves to visits any place where Clapton was playing. Alex is currently not actively working on the project anymore.
 
 ## Community Members
-Special thanks to our community members & Alpha tester: pal, 2fast4ever, Khargoosh, iTeachIT, Blaza, xtrmil, PandaFury, dan, MM, nanaviro
+Special thanks to our community members & Alpha tester: pal, 2fast4ever, Khargoosh, iTeachIT, Blaza, xtrmil, PandaFury, dan, MM, nanaviro and many more ...
