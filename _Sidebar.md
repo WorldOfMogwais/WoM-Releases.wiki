@@ -4,11 +4,11 @@
 ### Be a part of the WoM community and get the news first!
 [Discord community chat](https://discord.gg/2Aq2rb5)
 
-### Transaction explorer
-[Mogwai Coin Explorer (MOG transactions)](https://explorer.mogwaicoin.org/)
-
 ### Markets
 [MOG live quotes](https://www.coingecko.com/en/coins/mogwai#markets)
+
+### Transaction explorer
+[Mogwai Coin Explorer (MOG transactions)](https://explorer.mogwaicoin.org/)
 
 ### The World of Mogwais on the internet
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Mogwai Coin (MOG)](https://www.mogwaicoin.org/)
