@@ -10,6 +10,27 @@ Therefore our ideas are almost inexhaustible, unfortunately we cannot implement 
 * Most precious items (acquired on date x)
 * How many miles/km explored ...
 
+## Music and FX
+* FX sounds will be currently used from the existing assets
+* Music and FX for Alpha version not top priority
+* In the future there will be a call for tenders for trailer videos.
+* We love music and are aware that it is an important component of the game. Therefore we will buy suitable music and effects at a later point in time and compose parts ourselves.
+
+## Personalized 3D Mogwai 
+Main merchandising feature is the ordering of your own personalized 3D Mogwai directly in the game. The coins used for this will not be burned, but will be credited to the development fund.
+
+## Website
+* General information
+* stories about the Mogwai universe
+* Platform for community
+* Mogwai news, game updates
+* Shop with ingame and merchandising items
+* See your Mogwai with all current stats and items
+* Compare to other Mogwais
+* Ranking lists
+* Challenge an community opponent to a duel
+* The players should be able to identify with their Mogwais and present themselves to other players. Display of special fights, such as against a dragon at level 22. The equipment, clothing, items and other equipment should also be displayed on the website.
+
 ## Other
 * Animal friend who supports the Mogwai (can also heal for example)
 * Breeding new Mogwais
