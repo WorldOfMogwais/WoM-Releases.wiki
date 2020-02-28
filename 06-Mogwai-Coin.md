@@ -2,7 +2,7 @@
 Mogwai Coin is an innovative and adaptive modern cryptocurrency available to everyone. Cryptocurrencies experienced an amazing level of growth in awareness, but still only a fragment of people uses them daily or even possesses a cryptocurrency wallet. One of the main goals of Mogwaicoin is to lower the hurdles for mainstream adaptation of blockchain projects by creating new incents with interaction and gamification elements, paired with a wide disposability on mobile devices and personal computers.
 
 ## What is Mogwai Coin
-<p align="left"><img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> An adaptive and cutting-edge CryptocurrencyBeeing forked of Dash a cryptocurrency of the twenty-first century, we can offer solid features like masternode-technology, near-instant and secure payments, anonymous transaction and last but not least gamification elements for the community. </p>
+<p align="left"><img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> An adaptive and cutting-edge Cryptocurrency beeing forked of Dash a cryptocurrency of the twenty-first century, we can offer solid features like masternode-technology, near-instant and secure payments, anonymous transaction and last but not least gamification elements for the community. </p>
 
 <p align="left"><img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> An innovative and experimental blockchain projectDriven by the idea of adding community interaction and gamification elements to the blockchain technology. </p>
 
