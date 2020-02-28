@@ -1,14 +1,17 @@
 ### The World of Mogwais on the internet
-[Mogwai Coin (MOG)](https://www.mogwaicoin.org/)
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Mogwai Coin (MOG)](https://www.mogwaicoin.org/)
 
-[Youtube Mogwai Coin](https://www.youtube.com/channel/UCGfvabJ4RPx1dOd_DKo2Ybg) / [Youtube darkfriend77](https://www.youtube.com/channel/UCP328kHSJpTXzL6iVHqFi6w)
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Youtube Mogwai Coin](https://www.youtube.com/channel/UCGfvabJ4RPx1dOd_DKo2Ybg) / [darkfriend77](https://www.youtube.com/channel/UCP328kHSJpTXzL6iVHqFi6w)
 
-[Twitter](https://twitter.com/mogwaicoin)
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Twitter](https://twitter.com/mogwaicoin)
 
-[Github Releases](https://github.com/WorldOfMogwais/WoM-Releases)
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Github Releases](https://github.com/WorldOfMogwais/WoM-Releases)
 
-[Github Issues](https://github.com/WorldOfMogwais/WoM-Releases/issues)
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Github Issues](https://github.com/WorldOfMogwais/WoM-Releases/issues)
 
-[Github Enhancements](  https://github.com/orgs/WorldOfMogwais/projects/4)
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Github Enhancements](  https://github.com/orgs/WorldOfMogwais/projects/4)
 
-[Github Bugs](https://github.com/orgs/WorldOfMogwais/projects/1)
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Github Bugs](https://github.com/orgs/WorldOfMogwais/projects/1)
+
+### Friends
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [2much.ch - Artist & Illustrator](http://www.2much.ch/)
