@@ -14,4 +14,4 @@
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Github Bugs](https://github.com/orgs/WorldOfMogwais/projects/1)
 
 ### Friends
-<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [2much.ch - Artist & Illustrator](http://www.2much.ch/)
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [2much.ch - Passionate and talented Artist & Illustrator](http://www.2much.ch/)
