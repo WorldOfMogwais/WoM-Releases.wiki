@@ -1,4 +1,4 @@
-### Create your own wallet (required for the game)
+### Create your own wallet (mandatory for the game)
 link
 
 ### Download WoM
