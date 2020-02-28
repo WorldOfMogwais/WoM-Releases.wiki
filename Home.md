@@ -20,9 +20,12 @@ The World of Mogwai Team
 ## Story
 The World of Mogwai game is based on Mogwai Coin, an experimental blockchain project, driven by the idea of adding gamification to the blockchain technology. Beeing forked of [Dash](https://www.dash.org/), an adaptive and cutting-edge cryptocurrency of the twenty-first century, we can offer solid features like masternode-technology (links to explanation), near-instant and secure payments, anonymous transaction and last but not least gamification elements for the community. In the game You interact with Mogwais. It's concept is based on popular role playing games and will include some features as found in trading card games. The story about "The World of Mogwais" is based on a cultural background in Asia. However, the story and the interpretation we are following is not limited to this universe. It involves creative ideas and fictional realities without any relation to culture or religious backgrounds.
 
+## Get the latest release
+The game is under constant development and is currently available in a playable alpha version. [Get the game for your plattform](https://github.com/WorldOfMogwais/WoM-Releases/releases/) and experience many exciting adventures with your Mogwais! Feedback is always welcome.
 
+Have fun!
 
-
+Latest Alpha-Release on youtube:
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=3gEIOvnoeRY
 " target="_blank"><img src="http://img.youtube.com/vi/3gEIOvnoeRY/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
