@@ -1,11 +1,12 @@
+### Download
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Get the game "The World of Mogwais" (Alpha Version)](https://github.com/WorldOfMogwais/WoM-Releases/releases/)
+
 ### The World of Mogwais on the internet
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Mogwai Coin (MOG)](https://www.mogwaicoin.org/)
 
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Youtube Mogwai Coin](https://www.youtube.com/channel/UCGfvabJ4RPx1dOd_DKo2Ybg) / [darkfriend77](https://www.youtube.com/channel/UCP328kHSJpTXzL6iVHqFi6w)
 
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Twitter](https://twitter.com/mogwaicoin)
-
-<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Github Releases](https://github.com/WorldOfMogwais/WoM-Releases/releases/)
 
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Github Issues](https://github.com/WorldOfMogwais/WoM-Releases/issues)
 
