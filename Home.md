@@ -26,6 +26,7 @@ The game is under constant development and is currently available in a playable 
 Have fun!
 
 Latest Alpha-Release on youtube:
+
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=3gEIOvnoeRY
 " target="_blank"><img src="http://img.youtube.com/vi/3gEIOvnoeRY/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
