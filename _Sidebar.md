@@ -1,4 +1,4 @@
-### Download
+### Download WoM
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Get the game "The World of Mogwais" (Alpha Version)](https://github.com/WorldOfMogwais/WoM-Releases/releases/)
 
 ### Be a part of the WoM community and get the news first!
