@@ -1,6 +1,6 @@
 ### Welcome to "The World of Mogwais" - One of the first games ever based on the blockchain technology!
 
-<p align="left"><img src="https://www.mogwaicoin.org/images/WoM-Logo.png" width="400" height="363"/></p>
+<p align="left"><img src="https://www.mogwaicoin.org/images/WoM-Logo.png"/></p>
 
 ## Introduction
 <p align="left"><img src="https://www.mogwaicoin.org/images/Gizmo-Happy.png"style="float: left;" width="80" height="80"/>
