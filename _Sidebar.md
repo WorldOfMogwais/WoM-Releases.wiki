@@ -1,6 +1,6 @@
 ### Start your own journey today!
 
-1. Get and create your own wallet (mandatory for the game) from https://www.mogwaicoin.org/
+1. Get and create your own wallet (mandatory for the game) from [www.mogwaicoin.org](https://www.mogwaicoin.org/)
 2. Download the game for your plattform <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> ["The World of Mogwais" (Alpha Version)](https://github.com/WorldOfMogwais/WoM-Releases/releases/)
 3. Create an Mogwai in the game
 4. Send some Mogwai Coins (MOG) to the deposit address which is in the top right corner
