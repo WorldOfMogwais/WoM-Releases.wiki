@@ -12,18 +12,18 @@ Thank you for believing in the vision and us and for being part of this exciting
 
 Warmest regards
 
-The World of Mogwai Team
+The World of Mogwais Team
 <p align="left"><img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> darkfriend77</p> 
 <p align="left"><img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> superreeen </p> 
 <p align="left"><img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> metastar77 </p>
 
 ## Story
-The World of Mogwai game is based on Mogwai Coin, an experimental blockchain project, driven by the idea of adding gamification to the blockchain technology. Beeing forked of [Dash](https://www.dash.org/), an adaptive and cutting-edge cryptocurrency of the twenty-first century, we can offer solid features like masternode-technology, near-instant and secure payments, anonymous transaction and last but not least gamification elements for the community. Get further information regarding the blockchain technology and the Mogwai Coin cryptocurrency [here](https://github.com/WorldOfMogwais/WoM-Releases/wiki/06-Mogwai-Coin-(Cryptocurrency)).
+The World of Mogwais game is based on Mogwai Coin, an experimental blockchain project, driven by the idea of adding gamification to the blockchain technology. Beeing forked of [Dash](https://www.dash.org/), an adaptive and cutting-edge cryptocurrency of the twenty-first century, we can offer solid features like masternode-technology, near-instant and secure payments, anonymous transaction and last but not least gamification elements for the community. Get further information regarding the blockchain technology and the Mogwai Coin cryptocurrency [here](https://github.com/WorldOfMogwais/WoM-Releases/wiki/06-Mogwai-Coin-(Cryptocurrency)).
 
 In the game You interact with one or more Mogwais. It's concept is based on popular role playing games and will include some features as found in trading card games. The story about "The World of Mogwais" is based on a cultural background in Asia. However, the story and the interpretation we are following is not limited to this universe. It involves creative ideas and fictional realities without any relation to culture or religious backgrounds.
 
 ## Gameplay Alpha Version
-The nature of the game is, that your mogwai is an indivuel creature wich you cannot control directly in the game. But he's depending on your management skills to become better and better. Stronger and more experienced mogwais can go on tougher adventures, defeat stronger opponents and, with a bit of luck, find special and rare items that makes him even better.
+The nature of the game is, that your Mogwai is an indivuel creature wich you cannot control directly in the game. But he's depending on your management skills to become better and better. Stronger and more experienced Mogwais can go on tougher adventures, defeat stronger opponents and, with a bit of luck, find special and rare items that makes him even better.
 
 The current version of the adventure is of course isn't the experience we target for. It will be something to watch and be thrilled. The passages where he explores the dungeon will be skipable and combats should have a great visual attraction.
 Dungeon statistics during the adventure and looting the mobs will enhance the adventure too.
@@ -56,7 +56,7 @@ Char management - One of the first games which stores the character information 
 The game does not require any additional server infrastructure, it is built on the individual nodes of the Mogwaicoin infrastructure.
 
 ### Transaction Explorer
-In the future, world of mogwai events can also be displayed via the Mogwaicoin explorer (browser where users track their transactions)
+In the future, World of Mogwais events can also be displayed via the Mogwaicoin explorer (browser where users track their transactions)
 
 ### Scalable
 Our assumption is that the number of simultaneous players will not be a problem. The block size is the deciding factor here. As a fallback, an action in the game could be delayed by for example 4 minutes.
@@ -68,7 +68,7 @@ One idea we want to pursue is that the player can activate a inbuilt miner funct
 The game makes use of the unchangeable and traceable system of the blockchain, where the adventures of the Mogwais can be followed by all players. For example the fights of the other players can be watched.
 
 ### Community driven
-The game will be complemented in a later phase by the World of Mogwai website, which will provide a platform for the community. It is planned to offer functionalities like tracking the adventures of other players, statistics, stories and merchandising.
+The game will be complemented in a later phase by the World of Mogwais website, which will provide a platform for the community. It is planned to offer functionalities like tracking the adventures of other players, statistics, stories and merchandising.
 
 ### Creativity
 Features such as pattern recognition on the block hash which unlocks special events such as premade maps in the game and more.
