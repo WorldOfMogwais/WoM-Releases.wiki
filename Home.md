@@ -1,4 +1,4 @@
-### Welcome to "The World of Mogwais" - one of the first games ever based on the blockchain technology
+### Welcome to "The World of Mogwais" - One of the first games ever based on the blockchain technology!
 
 <p align="left"><img src="https://www.mogwaicoin.org/images/WoM-Logo.png" src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="400" height="363"/></p>
 
