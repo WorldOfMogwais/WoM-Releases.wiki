@@ -1,8 +1,9 @@
-### Create your own wallet (mandatory for the game)
-link
+### Start your own journey today!
 
-### Download WoM
-<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Get the game "The World of Mogwais" (Alpha Version)](https://github.com/WorldOfMogwais/WoM-Releases/releases/)
+1. Create your own wallet (mandatory for the game)
+2. Download the game for your plattform <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> ["The World of Mogwais" (Alpha Version)](https://github.com/WorldOfMogwais/WoM-Releases/releases/)
+3. Create an Mogwai in the game
+4. Begin the journey!
 
 ### Be a part of the WoM community and get the news first
 [Discord community chat](https://discord.gg/2Aq2rb5)
