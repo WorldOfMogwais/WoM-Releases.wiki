@@ -21,7 +21,7 @@ Role: RPG, Pen & Paper Advisor
 A pen and paper fan since his childhood, games and diving into fantasy adventures have been driving Daniel for a lifetime. Working as a care assistant for living makes him probably the one with the smallest technical background, however he is compensating trough the experience in interhuman relations and communicational skills. Creating the monster and skill content in the World of Mogwais is a unique and challenging experience for him, which he dedicates himself with joy.
 
 ### Patrik B. 
-Role: Illustrator
+Role: Artist & Illustrator
 
 Patrik has been known for his passion painting masterful toons. He’s not one of big words and he prefers his work to do the talking for him www.2much.ch. We are proud having him in the team!
 
