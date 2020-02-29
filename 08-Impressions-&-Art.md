@@ -6,7 +6,7 @@
 <p align="left"><img src="https://github.com/WorldOfMogwais/WoM-Releases/blob/master/2020-02-29%2010_56_01-WoMGameClient2.png" /> Creator: WoM-Team / Assets: https://www.syntystudios.com </p>
 
 ### Start the Adventure
-<p align="left"><img src="https://github.com/WorldOfMogwais/WoM-Releases/blob/master/2020-02-29%2010_56_01-WoMGameClient3.png" />  Creator: WoM-Team / Assets: https://www.syntystudios.com  </p>
+<p align="left"><img src="https://github.com/WorldOfMogwais/WoM-Releases/blob/master/2020-02-29%2010_56_01-WoMGameClient3.png" />  Creator: WoM-Team / Assets: https://chassets.wordpress.com/  </p>
 
 ### Mogwai is exploring the dungeon
 <p align="left"><img src="https://github.com/WorldOfMogwais/WoM-Releases/blob/master/2020-02-29%2010_47_29-WoMGameClient4.png" />  Creator: WoM-Team / Assets: https://www.syntystudios.com  </p>
