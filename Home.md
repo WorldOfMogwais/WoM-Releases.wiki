@@ -18,10 +18,21 @@ The World of Mogwai Team
 <p align="left"><img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> metastar77 </p>
 
 ## Story
-The World of Mogwai game is based on Mogwai Coin, an experimental blockchain project, driven by the idea of adding gamification to the blockchain technology. Beeing forked of [Dash](https://www.dash.org/), an adaptive and cutting-edge cryptocurrency of the twenty-first century, we can offer solid features like masternode-technology (links to explanation), near-instant and secure payments, anonymous transaction and last but not least gamification elements for the community. In the game You interact with Mogwais. It's concept is based on popular role playing games and will include some features as found in trading card games. The story about "The World of Mogwais" is based on a cultural background in Asia. However, the story and the interpretation we are following is not limited to this universe. It involves creative ideas and fictional realities without any relation to culture or religious backgrounds.
+The World of Mogwai game is based on Mogwai Coin, an experimental blockchain project, driven by the idea of adding gamification to the blockchain technology. Beeing forked of [Dash](https://www.dash.org/), an adaptive and cutting-edge cryptocurrency of the twenty-first century, we can offer solid features like masternode-technology (links to explanation), near-instant and secure payments, anonymous transaction and last but not least gamification elements for the community.
+
+In the game You interact with one or more Mogwais. It's concept is based on popular role playing games and will include some features as found in trading card games. The story about "The World of Mogwais" is based on a cultural background in Asia. However, the story and the interpretation we are following is not limited to this universe. It involves creative ideas and fictional realities without any relation to culture or religious backgrounds.
+
+## Gameplay Alpha Version
+The nature of the game is, that your mogwai is an indivuel creature wich you cannot control directly in the game. But he's depending on your management skills to become better and better. Stronger and more experienced mogwais can go on tougher adventures, defeat stronger opponents and, with a bit of luck, find special and rare items that makes him even better.
+
+The current version of the adventure is of course isn't the experience we target for. It will be something to watch and be thrilled. The passages where he explores the dungeon will be skipable and combats should have a great visual attraction.
+Dungeon statistics during the adventure and looting the mobs will enhance the adventure too.
+
+So stay tuned, we publish new features in short intervals!
 
 ## Why is the game unique?
-Bot driven - The player interacts with the virtual character (Mogwai) by equipping him with items and sending him on exciting missions. From there, the AI expert system takes over and plays the game in the place of the player and imitating human behavior.
+### Bot driven
+The player interacts with the virtual character (Mogwai) by equipping him with items and sending him on exciting missions. From there, the AI expert system takes over and plays the game in the place of the player and imitating human behavior.
 
 ### On demand gaming
 The player can either watch the adventures live or follow them later and see which battles were won and which (hopefully rare) items were found.
