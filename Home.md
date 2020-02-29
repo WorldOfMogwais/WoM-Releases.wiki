@@ -18,7 +18,7 @@ The World of Mogwai Team
 <p align="left"><img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> metastar77 </p>
 
 ## Story
-The World of Mogwai game is based on Mogwai Coin, an experimental blockchain project, driven by the idea of adding gamification to the blockchain technology. Beeing forked of [Dash](https://www.dash.org/), an adaptive and cutting-edge cryptocurrency of the twenty-first century, we can offer solid features like masternode-technology (links to explanation), near-instant and secure payments, anonymous transaction and last but not least gamification elements for the community.
+The World of Mogwai game is based on Mogwai Coin, an experimental blockchain project, driven by the idea of adding gamification to the blockchain technology. Beeing forked of [Dash](https://www.dash.org/), an adaptive and cutting-edge cryptocurrency of the twenty-first century, we can offer solid features like masternode-technology, near-instant and secure payments, anonymous transaction and last but not least gamification elements for the community. Get further information regarding the blockchain technology and the Mogwai Coin cryptocurrency [here](https://github.com/WorldOfMogwais/WoM-Releases/wiki/06-Mogwai-Coin-(Cryptocurrency))
 
 In the game You interact with one or more Mogwais. It's concept is based on popular role playing games and will include some features as found in trading card games. The story about "The World of Mogwais" is based on a cultural background in Asia. However, the story and the interpretation we are following is not limited to this universe. It involves creative ideas and fictional realities without any relation to culture or religious backgrounds.
 
@@ -29,6 +29,8 @@ The current version of the adventure is of course isn't the experience we target
 Dungeon statistics during the adventure and looting the mobs will enhance the adventure too.
 
 So stay tuned, we publish new features in short intervals!
+
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Get the game "The World of Mogwais" (Alpha Version)](https://github.com/WorldOfMogwais/WoM-Releases/releases/)
 
 ## Why is the game unique?
 ### Bot driven
@@ -42,7 +44,9 @@ We are seeing a change in game consumption, many players no longer want to play 
 
 ### Education
 The game is designed to convey the Blockchain technology in a playful and immersive way.
-Burning coins - Actions in the game burns coins, this is the only way of interaction with The World of Mogwai. The concept of burning coins implements a unique deflationary factor.
+
+### Burning coins
+Actions in the game burns coins, this is the only way of interaction with The World of Mogwai. The concept of burning coins implements a unique deflationary factor.
 
 ### Broad Audience
 We are convinced that gamification will bring blockchain technology closer to a broad audience, especially to convince the Generation Z, they grew up with games and online worlds and are in our opinion very receptive to such an approach.
