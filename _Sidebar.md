@@ -1,4 +1,4 @@
-### Start your own journey today!
+### Start your own WoM-Journey today!
 
 1. Get and create your own wallet (mandatory for the game) from [www.mogwaicoin.org](https://www.mogwaicoin.org/)
 2. Download the game for your plattform <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> ["The World of Mogwais" (Alpha Version)](https://github.com/WorldOfMogwais/WoM-Releases/releases/)
