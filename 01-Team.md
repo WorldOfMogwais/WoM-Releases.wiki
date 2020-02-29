@@ -11,7 +11,7 @@ Role: Lead Developer (Technical)
 Senior Software Architect specializing in full stack development. He collected experience across the whole application stack, from front end to back end in multiple projects. With over fifteen years of IT experience and passion in the a genius when it comes to reverse engineering and automation concepts. Cédric and Rene have been working together in different projects in their freetime since 2012. His personal website and cv can be looked at [here](http://www.windegger.wtf).
 
 ### André S. alias metastar77
-Role: Game Designer
+Role: Project Manager & Game Designer
 
 Andre Schneider is a great organizer working as a product owner in the financial sector makes him a great help in the team when it comes to the questions about what a product needs to be ready for the market. His dedication to games is always present. He brings also a great technical background, when it comes to analytical skills. His sense of order is creating a lot of structure inside the project. Since he has taken control of the agile environment, we have gained transparence and coordinational skills.
 
