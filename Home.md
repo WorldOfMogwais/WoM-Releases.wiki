@@ -50,7 +50,9 @@ Actions in the game burns coins, this is the only way of interaction with The Wo
 
 ### Broad Audience
 We are convinced that gamification will bring blockchain technology closer to a broad audience, especially to convince the Generation Z, they grew up with games and online worlds and are in our opinion very receptive to such an approach.
-Char management - One of the first games which stores the character information on the block chain.
+
+### Char management
+One of the first games which stores the character information on the block chain.
 
 ### Infrastructure
 The game does not require any additional server infrastructure, it is built on the individual nodes of the Mogwaicoin infrastructure.
