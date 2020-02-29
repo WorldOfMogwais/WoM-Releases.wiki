@@ -5,7 +5,7 @@
 3. Create an Mogwai in the game
 4. Send some Mogwai Coins (MOG) to the deposit address which is in the top right corner
 5. Send 2 MOG's to the Mogwai address 
-5. Begin the journey!
+6. Begin the journey!
 
 ### Be a part of the WoM community and get the news first
 [Discord community chat](https://discord.gg/2Aq2rb5)
