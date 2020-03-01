@@ -48,3 +48,12 @@ Unfortunately the treasures are guarded by cruel monsters. Only the bravest hero
 
 ### Hidden access to the kingshall through the skeleton of an old dragon.
 <p align="left"><img src="https://github.com/WorldOfMogwais/WoM-Releases/blob/master/kh3.png" />  Creator: WoM-Team / Assets: https://www.syntystudios.com  </p>
+
+Navigation: [Home](https://github.com/WorldOfMogwais/WoM-Releases/wiki) | 
+[Team](https://github.com/WorldOfMogwais/WoM-Releases/wiki/01-Team) | 
+[Game manual](https://github.com/WorldOfMogwais/WoM-Releases/wiki/02-Game-manual) | 
+[Burning & Interaction Concept](https://github.com/WorldOfMogwais/WoM-Releases/wiki/03-Burning-&-Interaction--Concept) | [Enhancements](https://github.com/WorldOfMogwais/WoM-Releases/wiki/04-Enhancements) | 
+[Known Bugs](https://github.com/WorldOfMogwais/WoM-Releases/wiki/05-Known-Bugs) | 
+[Mogwai Coin](https://github.com/WorldOfMogwais/WoM-Releases/wiki/06-Mogwai-Coin-Cryptocurrency) | 
+[Future developments](https://github.com/WorldOfMogwais/WoM-Releases/wiki/07-Future-developments) | 
+[Impressions & Art](https://github.com/WorldOfMogwais/WoM-Releases/wiki/08-Impressions-&-Art)
