@@ -3,7 +3,7 @@
 ### Cédric D. alias darkfriend77
 Role: Founder & Lead Developer (Game)
 
-A creative mind when it comes to incent generating ideas, he has been working for over fifteen years as a developer in the financial sector . He gathered a lot of experience in cryptocurrency in the last few years where he was involved in mining operations and hardware development projects. He developed a fully autonomous and transparent blockchain lottery and has been known in the AI research community for being the creator of SabberStone, a complete and accurate hearthstone simulator which is currently used as platform for multiple master works and AI contests in the Artificial Intelligence research.
+A creative mind when it comes to incent generating ideas, he has been working for over fifteen years as a developer in the financial sector. He gathered a lot of experience in cryptocurrency in the last few years where he was involved in mining operations and hardware development projects. He developed a fully autonomous and transparent blockchain lottery and has been known in the AI research community for being the creator of SabberStone, a complete and accurate hearthstone simulator which is currently used as platform for multiple master works and AI contests in the Artificial Intelligence research.
 
 ### Rene W. alias supereeen
 Role: Lead Developer (Technical)
@@ -13,7 +13,7 @@ Senior Software Architect specializing in full stack development. He collected e
 ### André S. alias metastar77
 Role: Project Manager & Game Designer
 
-Andre Schneider is a great organizer working as a product owner in the financial sector makes him a great help in the team when it comes to the questions about what a product needs to be ready for the market. His dedication to games is always present. He brings also a great technical background, when it comes to analytical skills. His sense of order is creating a lot of structure inside the project. Since he has taken control of the agile environment, we have gained transparence and coordinational skills.
+André is a great organizer working as a product owner in the financial sector makes him a great help in the team when it comes to the questions about what a product needs to be ready for the market. His dedication to games is always present. He brings also a great technical background, when it comes to analytical skills. His sense of order is creating a lot of structure inside the project. Since he has taken control of the agile environment, we have gained transparence and coordinational skills.
 
 ### Daniel H.
 Role: RPG, Pen & Paper Advisor
@@ -31,4 +31,5 @@ Role: Core Support
 A great partner when it comes to seek out new ways to solve a question or find a little gap to pass through. He has been an early Bitcoin adapter with all the good and the bad parts of it. Working in the financial sector for over twenty years he is a great complement in our team. He is a passionate guitar player and loves to visits any place where Clapton was playing. Alex is currently not actively working on the project anymore.
 
 ## Community Members
-Special thanks to our community members & Alpha tester: pal, 2fast4ever, Khargoosh, iTeachIT, Blaza, xtrmil, PandaFury, dan, MM, nanaviro and many more ...
+Special thanks to our community members & Alpha tester: pal, 2fast4ever, Khargoosh, iTeachIT, Blaza, xtrmil, PandaFury, dan, MM, nanaviro, 01coin, torrantz, Sparkus, Algo, Serg, [Alt]oshi
+, sally.freitag and many more ...
