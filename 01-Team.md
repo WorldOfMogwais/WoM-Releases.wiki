@@ -33,3 +33,13 @@ A great partner when it comes to seek out new ways to solve a question or find a
 ## Community Members
 Special thanks to our community members & Alpha tester: pal, 2fast4ever, Khargoosh, iTeachIT, Blaza, xtrmil, PandaFury, dan, MM, nanaviro, 01coin, torrantz, Sparkus, Algo, Serg, [Alt]oshi
 , sally.freitag and many more ...
+
+Navigation: [Home](https://github.com/WorldOfMogwais/WoM-Releases/wiki) | 
+[Team](https://github.com/WorldOfMogwais/WoM-Releases/wiki/01-Team) | 
+[Game manual](https://github.com/WorldOfMogwais/WoM-Releases/wiki/02-Game-manual) | 
+[Burning & Interaction Concept](https://github.com/WorldOfMogwais/WoM-Releases/wiki/03-Burning-&-Interaction--Concept) | [Enhancements](https://github.com/WorldOfMogwais/WoM-Releases/wiki/04-Enhancements) | 
+[Known Bugs](https://github.com/WorldOfMogwais/WoM-Releases/wiki/05-Known-Bugs) | 
+[Mogwai Coin](https://github.com/WorldOfMogwais/WoM-Releases/wiki/06-Mogwai-Coin-Cryptocurrency) | 
+[Future developments](https://github.com/WorldOfMogwais/WoM-Releases/wiki/07-Future-developments) | 
+[Impressions & Art](https://github.com/WorldOfMogwais/WoM-Releases/wiki/08-Impressions-&-Art)
+
