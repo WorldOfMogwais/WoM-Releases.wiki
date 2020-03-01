@@ -7,18 +7,18 @@
 5. Send 2 MOG's to the Mogwai address 
 6. Begin the journey!
 
-### Be a part of the WoM community and get the news first
-[Discord community chat](https://discord.gg/2Aq2rb5)
+### Be part of the WoM community and get the news first
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Discord community chat](https://discord.gg/2Aq2rb5)
 
 ### Markets
-[MOG live quotes](https://www.coingecko.com/en/coins/mogwai)
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [MOG live quotes](https://www.coingecko.com/en/coins/mogwai)
 
-### Transaction explorer
-[Mogwai Coin Explorer (MOG transactions)](https://explorer.mogwaicoin.org/)
+### Mogwai Coin (MOG)
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Transactions Explorer](https://explorer.mogwaicoin.org/)
 
-### The World of Mogwais on the internet
-<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Mogwai Coin (MOG)](https://www.mogwaicoin.org/)
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Website](https://www.mogwaicoin.org/)
 
+### Social Media
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Youtube Mogwai Coin](https://www.youtube.com/channel/UCGfvabJ4RPx1dOd_DKo2Ybg) / [darkfriend77](https://www.youtube.com/channel/UCP328kHSJpTXzL6iVHqFi6w)
 
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Twitter](https://twitter.com/mogwaicoin)
@@ -29,6 +29,7 @@
 
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Telegram](https://t.me/mogwaicoin)
 
+### Github
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Github Issues](https://github.com/WorldOfMogwais/WoM-Releases/issues)
 
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Github Enhancements](  https://github.com/orgs/WorldOfMogwais/projects/4)
