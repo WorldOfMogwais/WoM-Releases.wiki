@@ -16,8 +16,8 @@ Therefore our ideas are almost inexhaustible, unfortunately we cannot implement 
 * In the future there will be a call for tenders for trailer videos.
 * We love music and are aware that it is an important component of the game. Therefore we will buy suitable music and effects at a later point in time and compose parts ourselves.
 
-## Personalized 3D Mogwai 
-Main merchandising feature is the ordering of your own personalized 3D Mogwai directly in the game. The coins used for this will not be burned, but will be credited to the development fund.
+## Personalized 3D Mogwai
+* Main merchandising feature will be the ordering of your own personalized 3D Mogwai directly in the game. The coins used for this will not be burned, but will be credited to the development fund.
 
 ## Website
 * General information
