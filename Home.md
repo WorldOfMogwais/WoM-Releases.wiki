@@ -32,6 +32,15 @@ So stay tuned, we publish new features in short intervals!
 
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Get the game "The World of Mogwais" (Alpha Version)](https://github.com/WorldOfMogwais/WoM-Releases/releases/)
 
+
+Please report your enhancements and bugs regarding WoM on our Github page. This makes it easier for us to track them. For better allocation please define the issues as "bug", "enhancement" or "question". Thanks a lot for your help! 
+
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Reported issues](https://github.com/WorldOfMogwais/WoM-Releases/issues)
+
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Bug triage](https://github.com/orgs/WorldOfMogwais/projects/1)
+
+<img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Enhancements proposals](https://github.com/orgs/WorldOfMogwais/projects/4)
+
 ## Why is the game unique?
 ### Bot driven
 The player interacts with the virtual character (Mogwai) by equipping him with items and sending him on exciting missions. From there, the AI expert system takes over and plays the game in the place of the player and imitating human behavior.
