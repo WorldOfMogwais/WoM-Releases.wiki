@@ -32,8 +32,7 @@ So stay tuned, we publish new features in short intervals!
 
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Get the game "The World of Mogwais" (Alpha Version)](https://github.com/WorldOfMogwais/WoM-Releases/releases/)
 
-
-Please report your enhancements and bugs regarding WoM on our Github page. This makes it easier for us to track them. For better allocation please define the issues as "bug", "enhancement" or "question". Thanks a lot for your help! 
+Please report your enhancements and bugs regarding WoM on our Github page. This makes it easier for us to track them. For better allocation please set the label as "bug", "enhancement" or "question". Thanks a lot for your help! 
 
 <img src="https://www.mogwaicoin.org/images/Mogwai-Logo%2064x64.png" style="float: left;" width="14" height="14"/> [Reported issues](https://github.com/WorldOfMogwais/WoM-Releases/issues)
 
