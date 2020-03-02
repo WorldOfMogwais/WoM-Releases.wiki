@@ -4,6 +4,10 @@ Thank you for your interest in the World of Mogwais. The game is currently in an
 
 ***
 
+* [Download & install the game](https://github.com/WorldOfMogwais/WoM-Releases/wiki/02-Game-manual#download--install)
+* [Sending Mogwai coins to the game wallet.](https://github.com/WorldOfMogwais/WoM-Releases/wiki/02-Game-manual#sending-mogwai-coins-to-the-game-wallet)
+
+***
 
 
 # Getting Started
