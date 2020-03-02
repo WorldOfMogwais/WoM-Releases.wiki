@@ -1,8 +1,12 @@
 Thank you for your interest in the World of Mogwais. The game is currently in an early alpha version and we are constantly developing it. Link: [Projects stats](https://github.com/orgs/WorldOfMogwais/projects)
 
+**Before getting started, you will require a [MogwaiCore Wallet](https://mogwaicoin.org/#section-6) and some Mogwaicoins. [Click here to get more information. ](https://mogwaicoin.org/index.html)**
 
-**Before getting started, you will require a [MogwaiCore Wallet](https://mogwaicoin.org/#section-6) and some Mogwaicoins.  [Click here to get more information. ](https://mogwaicoin.org/index.html)**
+***
 
+
+
+# Getting Started
 
 ## Download & install
 
@@ -41,6 +45,35 @@ _Write it down and store it somewhere safe._  Then **click** on **MNEMONIC** but
 Wallet generated and secured, you are now in the main dwelling.
 
 ![](https://github.com/iteachit/WoM-Game-wiki-files/blob/master/Screencap004.png)
+
+
+***
+
+## Sending Mogwai coins to the game wallet.
+
+Before we start, we need to get some Mogwai coins in the games wallet. With these coins we will be able to create our Mogwais; send them on adventures and revive them if need be. 
+
+**1.** Get your games wallet deposit address. We can find it at the top right portion of the screen of screen.
+
+_For windows users: You can also you can get the address from the file **C:\Users\xxxxx\AppData\LocalLow\Mogwaicoin\WoMGameClient\mogwaikeys.txt**_
+
+![](https://github.com/iteachit/WoM-Game-wiki-files/blob/master/Screencap005.png)
+
+
+**2.** Go to your Mogwai coin wallet on your desktop and send a **minimum of 2 coins**.  In this example I’m sending 5. 
+
+![](https://github.com/iteachit/WoM-Game-wiki-files/blob/master/Screencap006.png)
+
+
+After a few minutes, you should see the amount of Mogwai coins sent in the game wallet.
+
+![](https://github.com/iteachit/WoM-Game-wiki-files/blob/master/Screencap007.png)
+
+***
+
+
+
+
 
 Navigation: [Home](https://github.com/WorldOfMogwais/WoM-Releases/wiki) | 
 [Team](https://github.com/WorldOfMogwais/WoM-Releases/wiki/01-Team) | 
