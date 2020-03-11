@@ -79,7 +79,7 @@ At the bottom of the game screen you will notice a section that has a wallet add
 In your game wallet you can create as many slots as you like, thus as many characters as you would like. 
 Before we create the character, lets take a look at the interface.
 
-**screencap**
+![Create a character interface](https://github.com/WorldOfMogwais/WoM-Releases/blob/master/wiki_media/CreatingG_sc_01.png)
 
 <ol>
 <li>Slot / Characters address</li>
@@ -93,16 +93,16 @@ Before we create the character, lets take a look at the interface.
 
 <ol>
 <li>Send some coins to the slot where your character will be.<br/>
-<b><em>Click on the icon. That will send 2 MOG coins to the slot address.</em></b></li>
+<b><em>Click on the <img src="https://github.com/WorldOfMogwais/WoM-Releases/blob/master/wiki_media/CreatingG_sc_02.png" alt="plus icon"> icon. That will send 2 MOG coins to the slot address.</em></b></li>
 <br/>
 <li>Generate a character in the slot where you send the coins.<br/>
-<b><em>Click on the icon, this will start the process to generate a character.</em></b></li>
+<b><em>Click on the <img src="https://github.com/WorldOfMogwais/WoM-Releases/blob/master/wiki_media/CreatingG_sc_03.png" alt="bind icon"> icon, this will start the process to generate a character.</em></b></li>
 </ol>
-
+<br/>
 _Now be patient, this is where the magic happens. So, it might take a couple of minutes. Soon you will see your new Mogwai character._
-
-**screencap**<br/>
-Congratulations! Your Mogwai is now created. 
+<br/>
+![Mogwai character created](https://github.com/WorldOfMogwais/WoM-Releases/blob/master/wiki_media/CreatingG_sc_04.png)<br/><br/>
+<b>Congratulations! Your Mogwai is now created.</b>
 
 Navigation: [Home](https://github.com/WorldOfMogwais/WoM-Releases/wiki) | 
 [Team](https://github.com/WorldOfMogwais/WoM-Releases/wiki/01-Team) | 
