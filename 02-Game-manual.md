@@ -99,9 +99,14 @@ Before we create the character, lets take a look at the interface.
 <b><em>Click on the <img src="https://github.com/WorldOfMogwais/WoM-Releases/blob/master/wiki_media/CreatingG_sc_03.png" alt="bind icon"> icon, this will start the process to generate a character.</em></b></li>
 </ol>
 <br/>
+
 _Now be patient, this is where the magic happens. So, it might take a couple of minutes. Soon you will see your new Mogwai character._
+
+
+
+![Mogwai character created](https://github.com/WorldOfMogwais/WoM-Releases/blob/master/wiki_media/CreatingG_sc_04.png)
 <br/>
-![Mogwai character created](https://github.com/WorldOfMogwais/WoM-Releases/blob/master/wiki_media/CreatingG_sc_04.png)<br/><br/>
+
 <b>Congratulations! Your Mogwai is now created.</b>
 
 Navigation: [Home](https://github.com/WorldOfMogwais/WoM-Releases/wiki) | 
