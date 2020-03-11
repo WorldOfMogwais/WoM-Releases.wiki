@@ -5,6 +5,7 @@ Thank you for your interest in the World of Mogwais. The game is currently in an
 ***
 * [Download & install the game](https://github.com/WorldOfMogwais/WoM-Releases/wiki/02-Game-manual#download--install)
 * [Sending Mogwai coins to the game wallet.](https://github.com/WorldOfMogwais/WoM-Releases/wiki/02-Game-manual#sending-mogwai-coins-to-the-game-wallet)
+* [Creating a Mogwai Character](https://github.com/WorldOfMogwais/WoM-Releases/wiki/02-Game-manual#Creating-a-Mogwai-Character)
 
 ***
 
@@ -73,10 +74,35 @@ After a few minutes, you should see the amount of Mogwai coins sent in the game 
 ![](https://github.com/iteachit/WoM-Game-wiki-files/blob/master/Screencap007.png)
 
 ***
+## Creating a Mogwai Character
+At the bottom of the game screen you will notice a section that has a wallet address and coin amount. This is what we call a SLOT.  A slot is where a Mogwai Character can be created.
+In your game wallet you can create as many slots as you like, thus as many characters as you would like. 
+Before we create the character, lets take a look at the interface.
 
+**screencap**
 
+<ol>
+<li>Slot / Characters address</li>
+<li>Amount of coins in the characters wallet</li>
+<li>Click to send coins to the slot</li>
+<li>Create another slot</li>
+<li>Navigational buttons – navigate between your slots/characters</li>
+</ol>
 
+<u>Steps</u>
 
+<ol>
+<li>Send some coins to the slot where your character will be.<br/>
+<b><em>Click on the icon. That will send 2 MOG coins to the slot address.</em></b></li>
+<br/>
+<li>Generate a character in the slot where you send the coins.<br/>
+<b><em>Click on the icon, this will start the process to generate a character.</em></b></li>
+</ol>
+
+_Now be patient, this is where the magic happens. So, it might take a couple of minutes. Soon you will see your new Mogwai character._
+
+**screencap**<br/>
+Congratulations! Your Mogwai is now created. 
 
 Navigation: [Home](https://github.com/WorldOfMogwais/WoM-Releases/wiki) | 
 [Team](https://github.com/WorldOfMogwais/WoM-Releases/wiki/01-Team) | 
