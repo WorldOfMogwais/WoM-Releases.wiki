@@ -3,29 +3,6 @@ Thank you for your interest in the World of Mogwais. The game is currently in an
 **Before getting started, you will require a [MogwaiCore Wallet](https://mogwaicoin.org/#section-6) and some Mogwaicoins. [Click here to get more information. ](https://mogwaicoin.org/index.html)**
 
 ***
-**Creating a Mogwai Character
-At the bottom of the game screen you will notice a section that has a wallet address and coin amount. This is what we call a SLOT.  A slot is where a Mogwai Character can be created.
-In your game wallet you can create as many slots as you like, thus as many characters as you would like. 
-**screencap**
-
-<ol>
-<li>Slot / Characters address</li>
-<li>Amount of coins in the characters wallet</li>
-<li>Click to send coins to the slot</li>
-<li>Create another slot</li>
-<li>Navigational buttons – navigate between your slots/characters</li>
-</ol>
-
-
-
-
-1. Amount of coins in the characters wallet
-Click to send coins to the slot
-Create another slot
-Navigational buttons – navigate between your slots/characters
-
-
-***
 * [Download & install the game](https://github.com/WorldOfMogwais/WoM-Releases/wiki/02-Game-manual#download--install)
 * [Sending Mogwai coins to the game wallet.](https://github.com/WorldOfMogwais/WoM-Releases/wiki/02-Game-manual#sending-mogwai-coins-to-the-game-wallet)
 
